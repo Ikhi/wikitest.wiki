@@ -1,8 +1,8 @@
 ## Continents
 
 ## Combined
-United States, Canada, Mexico
-United Kingdom, Ireland
+* United States, Canada, Mexico
+* United Kingdom, Ireland
 
 ## United States
 Test
