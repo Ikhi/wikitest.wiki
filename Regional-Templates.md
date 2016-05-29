@@ -1,3 +1,5 @@
+## Continents
+
 ## Combined
 United States, Canada, Mexico
 United Kingdom, Ireland
